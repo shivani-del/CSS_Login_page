@@ -90,7 +90,6 @@ body {
     border: 2px solid #e1e1e1;
     border-radius: 8px;
     font-size: 1rem;
-    transition: border-color 0.3s ease;
     background-color: #fafafa;
 }
 
@@ -115,7 +114,6 @@ body {
     font-size: 1.1rem;
     font-weight: 600;
     cursor: pointer;
-    transition: background-color 0.3s ease, transform 0.2s ease;
     margin-top: 10px;
 }
 
@@ -138,7 +136,6 @@ body {
     color: #4a90e2;
     text-decoration: none;
     font-size: 0.9rem;
-    transition: color 0.3s ease;
 }
 
 .forgot-password:hover {
@@ -161,7 +158,6 @@ body {
     color: #4a90e2;
     text-decoration: none;
     font-weight: 500;
-    transition: color 0.3s ease;
 }
 
 .register-link a:hover {
